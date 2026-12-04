@@ -37,3 +37,7 @@ python pygamesteel_fixed.py
 ## Отчёт
 
 https://gist.github.com/lepexa228/824f00e7a04fee51b0049c909a9f40e9
+
+## Лабораторная работа № 3
+
+[Network Scanning](README_lab03.md)
