@@ -6,3 +6,5 @@ __pycache__/
 # Nmap scan results
 nmapres*.txt
 exmp_targets.txt
+nmapres*.xml
+nmapres*.html
