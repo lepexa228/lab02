@@ -1,4 +1,6 @@
-# AppSec Lab02 — Linux Security
+# Лабораторная работа № 2. Разграничение доступа в Linux
+
+![Linux-WSL2](https://img.shields.io/badge/Linux-WSL2-40536b) ![Access-POSIX%20ACL](https://img.shields.io/badge/Access-POSIX%20ACL-40536b)
 
 ## Цель работы
 
@@ -22,7 +24,7 @@
 | pygamesteel.py | Исходная программа с ошибками |
 | pygamesteel_fixed.py | Исправленная программа |
 | requirements.txt | Зависимости Python |
-| nmapres.txt | Файл для результатов Nmap |
+| .gitignore | Исключения для локальных файлов сканирования |
 | test_privesc.sh | Скрипт для исследования SUID |
 
 ## Запуск программы
@@ -34,10 +36,12 @@ pip install -r requirements.txt
 python pygamesteel_fixed.py
 ```
 
-## Отчёт
+## Результаты
 
-https://gist.github.com/lepexa228/824f00e7a04fee51b0049c909a9f40e9
+Права на screen изменены с 666 на 640. На пустом nmapres.txt проверены именованные ACL. В следующей работе права изменены для хранения результатов сканирования, а файл исключён из Git.
+
+[Отчёт с результатами проверки прав](https://gist.github.com/lepexa228/824f00e7a04fee51b0049c909a9f40e9)
 
 ## Лабораторная работа № 3
 
-[Network Scanning](README_lab03.md)
+[Сетевое сканирование](README_lab03.md)
